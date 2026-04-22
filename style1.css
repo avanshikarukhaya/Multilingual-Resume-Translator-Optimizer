@@ -1,0 +1,40 @@
+/* Gen AI Project- app2.py, pages-> index2.html, result.html, resources-> style1.css, requirements.txt */ 
+/* Run -> pip install flask deep-translator PyPDF2 python-docx -> python app2.py -> http://127.0.0.1:5000/ */
+
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+}
+.container {
+    width: 60%;
+    margin: auto;
+    background: #1e293b;
+    padding: 20px;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+textarea {
+    width: 90%;
+    padding: 10px;
+    margin-top: 10px;
+}
+select {
+    padding: 8px;
+    margin-top: 10px;
+}
+button {
+    padding: 10px 15px;
+    background: #38bdf8;
+    border: none;
+    color: white;
+    cursor: pointer;
+    margin-top: 15px;
+}
+button:hover {
+    background: #0ea5e9;
+}
+p {
+    text-align: left;
+}

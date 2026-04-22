@@ -1,0 +1,5 @@
+# Gen AI Project- app2.py, pages-> index2.html, result.html, resources-> style1.css, requirements.txt  
+# Run -> pip install flask deep-translator PyPDF2 python-docx -> python app2.py -> http://127.0.0.1:5000/
+
+flask
+deep-translator

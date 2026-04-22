@@ -1,0 +1,35 @@
+<!-- Gen AI Project- app2.py, pages-> index2.html, result.html, resources-> style1.css, requirements.txt --> 
+<!-- Run -> pip install flask deep-translator PyPDF2 python-docx -> python app2.py -> http://127.0.0.1:5000/ -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Translator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style1.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Multilingual Resume Translator & Optimizer</h1>
+    <form action="/process" method="post" enctype="multipart/form-data">
+        <label>Choose Resume File</label> <br>
+        <input type="file" name="file" accept=".pdf,.docx,.txt">
+        <br><br>
+        <label>OR</label> <br><br>
+        <label>Enter Resume Text:</label>
+        <textarea name="resume" rows="10" placeholder="Paste your resume here..."></textarea>
+        <br><br>
+        <label>Select Language:</label>
+        <select name="language">
+            <option value="english">English</option>
+            <option value="hindi">Hindi</option>
+            <option value="french">French</option>
+            <option value="german">German</option>
+            <option value="spanish">Spanish</option>
+            <option value="punjabi">Punjabi</option>
+        </select>
+        <br><br>
+        <button type="submit">Translate & Optimize</button>
+    </form>
+</div>
+</body>
+</html>
